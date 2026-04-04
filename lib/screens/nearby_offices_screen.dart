@@ -157,14 +157,14 @@ class _NearbyOfficesScreenState extends State<NearbyOfficesScreen> {
     return GoogleMap(
       initialCameraPosition: CameraPosition(
         target: LatLng(_currentPosition!.latitude, _currentPosition!.longitude),
-        zoom: 13,
+        zoom: 14, // Updated to 14 as per checklist
       ),
       onMapCreated: (controller) {},
       markers: _markers,
       myLocationEnabled: true,
       myLocationButtonEnabled: true,
       zoomControlsEnabled: false,
-      padding: const EdgeInsets.only(bottom: 180), // Padding for the bottom list
+      padding: const EdgeInsets.only(bottom: 180),
     );
   }
 

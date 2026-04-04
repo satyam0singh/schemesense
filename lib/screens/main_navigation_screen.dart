@@ -37,7 +37,7 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
     ).toList();
 
     _screens = [
-      const DashboardScreen(),
+      DashboardScreen(onTabChange: _onTabChange),
       SchemesResultScreen(
         schemes: generalSchemes,
         userProfile: widget.userProfile,
@@ -49,6 +49,12 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
       ),
       const UploadSchemeScreen(),
     ];
+  }
+
+  void _onTabChange(int index) {
+    setState(() {
+      _currentIndex = index;
+    });
   }
 
   @override

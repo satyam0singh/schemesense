@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 /// App-wide constants
 class AppConstants {
   static const String appName = 'SchemeAssist AI';
-  static const String apiBaseUrl = 'http://10.0.2.2:8000';
+  static const String apiBaseUrl = 'https://schemesense-backenedcopy.onrender.com';
 }
 
 /// Color palette used across the app

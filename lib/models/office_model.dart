@@ -19,10 +19,10 @@ class OfficeModel {
   /// Factory constructor to create OfficeModel from JSON
   factory OfficeModel.fromJson(Map<String, dynamic> json) {
     return OfficeModel(
-      name: json['name'] as String? ?? 'Unknown Office',
-      type: json['type'] as String? ?? 'N/A',
-      lat: (json['lat'] as num?)?.toDouble() ?? 0.0,
-      lng: (json['lng'] as num?)?.toDouble() ?? 0.0,
+      name: (json['name'] ?? json['office_name']) as String? ?? 'Unknown Office',
+      type: (json['type'] ?? json['office_type']) as String? ?? 'N/A',
+      lat: (json['lat'] ?? json['latitude'] as num?)?.toDouble() ?? 0.0,
+      lng: (json['lng'] ?? json['longitude'] as num?)?.toDouble() ?? 0.0,
       address: json['address'] as String? ?? 'No Address Provided',
       distance: (json['distance'] as num?)?.toDouble() ?? 0.0,
     );

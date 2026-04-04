@@ -1,28 +1,5 @@
-# Miscellaneous
-*.class
-*.log
-*.pyc
-*.swp
-.DS_Store
-.atom/
-.buildlog/
-.history
-.svn/
-migrate_working_dir/
-
-# IntelliJ related
-*.iml
-*.ipr
-*.iws
-.idea/
-
-# The .vscode folder contains launch configuration and tasks to configure
-# the debugger for Flutter, which you may wish to be included in version control.
-.vscode/
-
 # Flutter/Dart/Pub related
-**/doc/api/
-**/ios/Flutter/.last_build_id
+# -------------------------
 .dart_tool/
 .flutter-plugins
 .flutter-plugins-dependencies
@@ -31,56 +8,17 @@ migrate_working_dir/
 .pub/
 /build/
 
-# Symbolication related
-app.*.symbols
+# Symlinks to other directories
+.symlinks/
 
-# Obfuscation related
-app.*.map.json
-
-# iOS/macOS
-**/ios/**/*.mode1v3
-**/ios/**/*.mode2v3
-**/ios/**/*.moved-aside
-**/ios/**/*.pbxuser
-**/ios/**/*.perspectivev3
-**/ios/**/*sync/
-**/ios/**/.sconsign.dblite
-**/ios/**/.tags*
-**/ios/**/.vagrant/
-**/ios/**/DerivedData/
-**/ios/**/Icon?
-**/ios/**/Icon??
-**/ios/**/Icon???
-**/ios/**/Icon????
-**/ios/**/Icon?????
-**/ios/**/Icon??????????
-**/ios/**/Flutter/Flutter.framework/Flutter
-**/ios/**/Flutter/Flutter.podspec
-**/ios/** Flutter/Generated.xcconfig
-**/ios/**/flutter_assets/
-**/ios/**/flutter_export_environment.sh
-**/ios/**/GoogleService-Info.plist
-**/ios/**/ServiceAcountKey.json
-**/ios/.symlinks/
-**/ios/*.xcconfig
-**/ios/*.xcworkspace/
-**/ios/Flutter/Flutter.framework
-**/ios/Flutter/Flutter.podspec
-
-# macOS
-**/macos/Flutter/GeneratedPluginRegistrant.swift
-**/macos/Flutter/Flutter-Debug.xcconfig
-**/macos/Flutter/Flutter-Release.xcconfig
-**/macos/Flutter/GeneratedPluginRegistrant.swift
-
-# Android Studio will place build artifacts here
+# Android related
+# ---------------
 **/android/app/debug
 **/android/app/profile
 **/android/app/release
 **/android/app/outputs
-
-# Android related
-**/android/**/GeneratedPluginRegistrant.java
+**/android/app/signing-key.jks
+**/android/app/signing-key.p12
 **/android/key.properties
 **/android/.gradle/
 **/android/captures/
@@ -91,8 +29,65 @@ app.*.map.json
 **/android/local.properties
 **/android/**/GeneratedPluginRegistrant.java
 
+# iOS/macOS related
+# -----------------
+**/ios/Flutter/.last_build_id
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/app.framework
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/flutter_assets/
+**/ios/Flutter/Generated_pod.xcconfig
+**/ios/.symlinks/
+**/ios/*.xcconfig
+**/ios/*.xcworkspace/
+**/ios/**/GoogleService-Info.plist
+**/ios/**/ServiceAccountKey.json
+
+# IDEs and Editors
+# ----------------
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.history/
+
+# OS generated
+# ------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Miscellaneous
+# -------------
+*.log
+*.pyc
+*.swp
+.buildlog/
+.svn/
+
+# Secrets and environment
+# -----------------------
+.env*
+secrets.yaml
+api_keys.json
+
 # Web
+# ---
 lib/generated_plugin_registrant.dart
 
-# Exceptions to above rules.
-!/packages/flutter_tools/test/data/dart_dependencies_test/**/.packages
+# Build Artifacts
+# ---------------
+*.apk
+*.aab
+*.exe
+*.dll
+*.so
+*.dylib
+*.msi
